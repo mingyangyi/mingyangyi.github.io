@@ -54,7 +54,7 @@ Yu Li, __Mingyang Yi__†, Xiuyu Li, Ju Fan, Fuxin Jiang, Binbin Chen, Peng Li, 
 Yining Zhang, __Mingyang Yi†__, Chen Wang, Xuwen Xiang, Tianhe Jia, Zedong Dan, Chengqing Zong, Yue Wang†  
 31th Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)
 
-[Black-Box Embedding Inversion Attack on Vector Databases]  
+[Black-Box Embedding Inversion Attack on Vector Databases](https://dl.acm.org/doi/epdf/10.1145/3770855.3817917)    
 Lichao Sun, Yuncheng Wu, Haichao Sha, Xinjian Luo, __Mingyang Yi__, Meihui Zhang, Cuiping Li, Hong Chen  
 32nd Conference on Knowledge Discovery and Data Mining (KDD 2026)
 
