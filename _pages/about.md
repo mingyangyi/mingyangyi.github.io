@@ -46,6 +46,14 @@ Publications
 ======
 "*" means equally contribution, "†" means corresponding author
 
+[Reasoning and Tool-use Compete in Agentic RL:From Quantifying Interference to Disentangled Tuning](https://arxiv.org/abs/2602.00994)  
+Yu Li, __Mingyang Yi__†, Xiuyu Li, Ju Fan, Fuxin Jiang, Binbin Chen, Peng Li, Jie Song, Tieying Zhang†  
+31th Conference on Empirical Methods in Natural Language Processing (EMNLP 2026) 
+
+[HTAM: Hierarchical Transition-Attended Memory for Operator Optimization](https://arxiv.org/html/2605.29734v1)  
+Yining Zhang, __Mingyang Yi†__, Chen Wang, Xuwen Xiang, Tianhe Jia, Zedong Dan, Chengqing Zong, Yue Wang†  
+31th Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)
+
 [Black-Box Embedding Inversion Attack on Vector Databases]  
 Lichao Sun, Yuncheng Wu, Haichao Sha, Xinjian Luo, __Mingyang Yi__, Meihui Zhang, Cuiping Li, Hong Chen  
 32nd Conference on Knowledge Discovery and Data Mining (KDD 2026)
@@ -55,15 +63,15 @@ Xiuyu Li, Jinkai Zhang, __Mingyang Yi__†, Yu Li, Longqiang Wang, Yue Wang, Ju 
 43th International Conference on Machine Learning (ICML 2026)
 
 [Reward-SQL: Boosting Text-to-SQL via Stepwise Reasoning and Process-Supervised Rewards](https://arxiv.org/abs/2505.04671)  
-Yuxin Zhang, Meihao Fan, Ju Fan†, __Mingyang Yi__, Yuyu Luo, Jian Tan, Guoliang Li  
-Special Interest Group on Management of Data (SIGMOD 2026)
+Yuxin Zhang, Meihao Fan, Ju Fan, __Mingyang Yi__, Yuyu Luo, Jian Tan, Guoliang Li  
+52nd Special Interest Group on Management of Data (SIGMOD 2026)
 
 [Continuous-time Riemannian SGD and SVRG Flows on Wasserstein Probabilistic Space](https://arxiv.org/abs/2401.13530)  
 __Mingyang Yi__, Bohan Wang  
 39th Conference on Neural Information Processing Systems (NeurIPS 2025)
 
 [TANDEM: Bi-Level Data Mixture Optimization with Twin Networks](https://openreview.net/pdf?id=szBFUtBzWP)  
-Jiaxing Wang, Deping Xiang, Jin Xu, __Mingyang Yi__†, Guoqiang Gong, Zicheng Zhang, Haoran Li, pengzhang liu, Zhen Chen, Ke Zhang, Ju Fan, Qixia Jiang  
+Jiaxing Wang, Deping Xiang, Jin Xu, __Mingyang Yi__†, Guoqiang Gong, Zicheng Zhang, Haoran Li, Pengzhang Liu, Zhen Chen, Ke Zhang, Ju Fan, Qixia Jiang  
 39th Conference on Neural Information Processing Systems (NeurIPS 2025)  
 
 [Stability and Sharper Risk Bounds with Convergence Rate $\tilde{O}(1/n^2)$](https://openreview.net/pdf?id=dCcWKeO4y4)  
@@ -149,10 +157,6 @@ Preprint
 Xuerui Su, Yue Wang, Jinhua Zhu, __Mingyang Yi__, Feng Xu, Zhiming Ma, Yuting Liu  
 Preprint 
 
-[Reasoning and Tool-use Compete in Agentic RL:From Quantifying Interference to Disentangled Tuning](https://arxiv.org/abs/2602.00994)  
-Yu Li, __Mingyang Yi__†, Xiuyu Li, Ju Fan, Fuxin Jiang, Binbin Chen, Peng Li, Jie Song, Tieying Zhang  
-Preprint
-
 [Towards a Theoretical Understanding to the Generalization of RLHF](https://arxiv.org/abs/2601.16403)  
 Zhaochun Li, __Mingyang Yi__†, Yue Wang, Shisheng Cui, Yong Liu  
 Preprint
@@ -163,10 +167,6 @@ Preprint
 
 [OFA-Diffusion Compression: Compressing Diffusion Model in One-Shot Manner](https://arxiv.org/abs/2604.12668)  
 Haoyang Jiang, Zekun Wang, __Mingyang Yi†__, Xiuyu Li, Lanqing Hu, Junxian Cai, Qingbin Liu, Xi Chen, Ju Fan  
-Preprint
-
-[HTAM: Hierarchical Transition-Attended Memory for Operator Optimization](https://arxiv.org/html/2605.29734v1)  
-Yining Zhang, __Mingyang Yi†__, Chen Wang, Xuwen Xiang, Tianhe Jia, Zedong Dan, Chengqing Zong, Yue Wang  
 Preprint
 
 [Turning Off-Policy Tokens On-Policy: A Plug-in Approach for Improving LLM Alignment](https://arxiv.org/abs/2607.04728)  
