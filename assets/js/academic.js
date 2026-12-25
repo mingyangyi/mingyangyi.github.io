@@ -27,7 +27,11 @@ if (sections.length > 1) {
   let previous;
   function updateNavigation() {
     const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
-    const current = atEnd ? sections[sections.length - 1] :
+    // Several links near the footer can lead to the same scroll position.
+    const target = atEnd && sections.find(section =>
+      location.hash === "#" + section.id && section.getBoundingClientRect().top >= 0
+    );
+    const current = atEnd ? target || sections[sections.length - 1] :
       sections.filter(section => section.getBoundingClientRect().top <= 115).pop() || sections[0];
     if (current === previous) return;
     previous = current;
@@ -39,6 +43,7 @@ if (sections.length > 1) {
   updateNavigation();
   window.addEventListener("scroll", updateNavigation, { passive: true });
   window.addEventListener("resize", updateNavigation);
+  window.addEventListener("hashchange", updateNavigation);
 }
 
 const filters = document.querySelector(".filters");
@@ -105,7 +110,7 @@ if (viewer?.showModal) {
   });
 }
 
-// Include working paper links when the announcement is shared as plain text.
+// Copy the current recruitment notice without the button label.
 const copyAd = document.querySelector(".copy-ad");
 if (copyAd && navigator.clipboard?.writeText) {
   copyAd.hidden = false;
@@ -113,15 +118,9 @@ if (copyAd && navigator.clipboard?.writeText) {
   let resetLabel;
   copyAd.addEventListener("click", async () => {
     const notice = copyAd.closest("section");
-    const body = notice.querySelector(".ad-body").cloneNode(true);
-    for (const link of body.querySelectorAll("a[href^='http']")) {
-      link.append(" " + link.href);
-    }
-    for (const list of body.querySelectorAll("ol, ul")) {
-      [...list.children].forEach((item, index) => item.prepend((index + 1) + ". "));
-    }
-    const lines = [...body.querySelectorAll("p, h3, li")].map(el => el.textContent.trim());
-    lines.unshift(notice.querySelector("h2").textContent.trim());
+    const lines = [...notice.querySelectorAll("h2, h3, p, li")].map(el =>
+      (el.matches("li") ? "• " : "") + el.textContent.trim()
+    );
     try {
       await navigator.clipboard.writeText(lines.join("\n\n"));
       copyAd.textContent = "已复制";
