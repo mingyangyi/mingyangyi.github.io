@@ -1,0 +1,259 @@
+# Keep published papers first, followed by preprints. Add a summary to feature a paper on the homepage.
+- id: agentic-rl
+  title: 'Reasoning and Tool-Use Compete in Agentic RL: From Quantifying Interference to Disentangled Tuning'
+  authors: Yu Li, Mingyang Yi†, Xiuyu Li, Ju Fan, Fuxin Jiang, Binbin Chen, Peng Li, Jie Song, Tieying Zhang†
+  venue: EMNLP
+  year: 2026
+  url: https://aclanthology.org/2026.emnlp-main.1036/
+  figure: agent
+  summary: Training an agent to reason and call tools can push its parameters in competing directions. We measure this interference and train separate low-rank adapters for the two skills.
+
+- id: htam
+  title: 'HTAM: Hierarchical Transition-Attended Memory for Operator Optimization'
+  authors: Yining Zhang, Mingyang Yi†, Chen Wang, Xuwen Xiang, Tianhe Jia, Zedong Dan, Chengqing Zong, Yue Wang†
+  venue: EMNLP
+  year: 2026
+  url: https://aclanthology.org/2026.emnlp-main.531/
+  note: Oral · Best Paper Nominee
+  figure: memory
+  summary: How can a language model reuse past attempts to speed up GPU code? HTAM stores broad optimization directions and specific code changes in a two-level graph, then retrieves a strategy for the next step.
+
+- id: vector-db
+  title: Black-Box Embedding Inversion Attack on Vector Databases
+  authors: Lichao Sun, Yuncheng Wu, Haichao Sha, Xinjian Luo, Mingyang Yi, Meihui Zhang, Cuiping Li, Hong Chen
+  venue: KDD
+  year: 2026
+  url: https://doi.org/10.1145/3770855.3817917
+
+- id: ets
+  title: 'ETS: Energy-Guided Test-Time Scaling for Training-Free RL Alignment'
+  authors: Xiuyu Li*, Jinkai Zhang*, Mingyang Yi†, Yu Li, Longqiang Wang, Yue Wang, Ju Fan
+  venue: ICML
+  year: 2026
+  url: https://arxiv.org/abs/2601.21484
+  figure: energy
+  summary: ETS uses Monte Carlo estimates at inference time to sample from a reward-guided policy. This lets a language model respond to a reward signal without another round of training.
+
+- id: reward-sql
+  title: 'Reward-SQL: Boosting Text-to-SQL via Stepwise Execution-Aware Reasoning and Process-Supervised Rewards'
+  authors: Yuxin Zhang, Meihao Fan, Ju Fan†, Mingyang Yi, Yuyu Luo, Guoliang Li, Bin Wu, Wenchao Zhou
+  venue: SIGMOD
+  year: 2026
+  url: https://arxiv.org/abs/2505.04671
+
+- id: wasserstein
+  title: Continuous-time Riemannian SGD and SVRG Flows on Wasserstein Probabilistic Space
+  authors: Mingyang Yi, Bohan Wang
+  venue: NeurIPS
+  year: 2025
+  url: https://arxiv.org/abs/2401.13530
+  figure: optimization
+  summary: We study stochastic gradient descent and variance reduction when the optimization variable is a probability distribution. The resulting continuous-time flows have convergence rates that match their Euclidean counterparts.
+
+- id: tandem
+  title: 'TANDEM: Bi-Level Data Mixture Optimization with Twin Networks'
+  authors: Jiaxing Wang, Deping Xiang, Jin Xu, Mingyang Yi†, Guoqiang Gong, Zicheng Zhang, Haoran Li, Pengzhang Liu†, Zhen Chen, Ke Zhang, Ju Fan, Qixia Jiang
+  venue: NeurIPS
+  year: 2025
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/d54ed4b9abe9bb5d662e67c64b9e1abe-Abstract-Conference.html
+
+- id: risk-bounds
+  title: Stability and Sharper Risk Bounds with Convergence Rate Õ(1/n²)
+  authors: Bowei Zhu, Shaojie Li†, Mingyang Yi†, Yong Liu†
+  venue: NeurIPS
+  year: 2025
+  url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/1a1fdc38c75953abc2d7cd2770bb1f1a-Abstract-Conference.html
+
+- id: tr-pts
+  title: 'TR-PTS: Task-Relevant Parameter and Token Selection for Efficient Tuning'
+  authors: Siqi Luo, Haoran Yang, Yi Xin, Mingyang Yi, Guangyang Wu, Guangtao Zhai, Xiaohong Liu
+  venue: ICCV
+  year: 2025
+  url: https://arxiv.org/abs/2507.22872
+
+- id: robustness
+  title: Improved Diffusion-based Generative Model with Better Adversarial Robustness
+  authors: Zekun Wang*, Mingyang Yi*†, Shuchen Xue, Zhenguo Li, Ming Liu†, Bing Qin, Zhi-Ming Ma
+  venue: ICLR
+  year: 2025
+  url: https://arxiv.org/abs/2502.17099
+
+- id: text-to-image
+  title: Towards Understanding the Working Mechanism of Text-to-Image Diffusion Model
+  authors: Mingyang Yi*†, Aoxue Li*, Yi Xin*, Zhenguo Li
+  venue: NeurIPS
+  year: 2024
+  url: https://arxiv.org/abs/2405.15330
+  figure: diffusion
+  summary: When does a text prompt shape a generated image? We find that the first denoising steps establish the overall shape. Later steps primarily fill in texture and other fine details.
+
+- id: v-petl
+  title: 'V-PETL Bench: A Unified Visual Parameter-Efficient Transfer Learning Benchmark'
+  authors: Yi Xin*, Siqi Luo*, Xuyang Liu*, Yuntao Du*, Haodi Zhou, Xinyu Cheng, Christina Lee, Junlong Du, Haozhe Wang, Mingcai Chen, Ting Liu, Guimin Hu, Zhongwei Wan, Rongchao Zhang, Aoxue Li, Mingyang Yi, Xiaohong Liu†
+  venue: NeurIPS
+  year: 2024
+  url: https://proceedings.neurips.cc/paper_files/paper/2024/hash/935de67d1a033fd517cb49d192b5c008-Abstract-Datasets_and_Benchmarks_Track.html
+
+- id: sa-solver
+  title: 'SA-Solver: Stochastic Adams Solver for Fast Sampling of Diffusion Models'
+  authors: Shuchen Xue, Mingyang Yi†, Weijian Luo, Shifeng Zhang, Jiacheng Sun, Zhenguo Li, Zhi-Ming Ma
+  venue: NeurIPS
+  year: 2023
+  url: https://arxiv.org/abs/2309.05019
+
+- id: correlation-shift
+  title: Breaking Correlation Shift via Conditional Invariant Regularizer
+  authors: Mingyang Yi, Ruoyu Wang, Jiacheng Sun, Zhenguo Li, Zhi-Ming Ma
+  venue: ICLR
+  year: 2023
+  url: https://arxiv.org/abs/2207.06687
+  figure: generalization
+  summary: A classifier may rely on a feature that predicts the label in training but loses that association at test time. We measure how much predictions depend on such features within each class and use this measure to regularize training.
+
+- id: contrastive
+  title: Towards the Generalization of Contrastive Self-supervised Learning
+  authors: Weiran Huang*, Mingyang Yi*, Xuyang Zhao*, Zihao Jiang
+  venue: ICLR
+  year: 2023
+  url: https://arxiv.org/abs/2111.00743
+
+- id: excess-risk
+  title: Characterization of Excess Risk for Locally Strongly Convex Population Risk
+  authors: Mingyang Yi*, Ruoyu Wang*, Zhi-Ming Ma
+  venue: NeurIPS
+  year: 2022
+  url: https://arxiv.org/abs/2012.02456
+
+- id: bn-training
+  title: 'Accelerating Training of Batch Normalization: A Manifold Perspective'
+  authors: Mingyang Yi
+  venue: UAI
+  year: 2022
+  url: https://arxiv.org/abs/2101.02916
+
+- id: causal
+  title: Out-of-distribution Generalization with Causal Invariant Transformations
+  authors: Ruoyu Wang*, Mingyang Yi*, Zhitang Chen, Shengyu Zhu
+  venue: CVPR
+  year: 2022
+  url: https://arxiv.org/abs/2203.11528
+
+- id: resnet
+  title: Stabilize Deep ResNet with a Sharp Scaling Factor τ
+  authors: Huishuai Zhang, Da Yu, Mingyang Yi, Wei Chen, Tie-Yan Liu
+  venue: Machine Learning
+  year: 2022
+  url: https://arxiv.org/abs/1903.07120
+
+- id: ood
+  title: Improved OOD Generalization via Adversarial Training and Pre-training
+  authors: Mingyang Yi, Lu Hou, Jiacheng Sun, Lifeng Shang, Xin Jiang, Qun Liu, Zhi-Ming Ma
+  venue: ICML
+  year: 2021
+  url: https://arxiv.org/abs/2105.11144
+
+- id: reweighting
+  title: Reweighting Augmented Samples by Minimizing the Maximal Expected Loss
+  authors: Mingyang Yi, Lu Hou, Lifeng Shang, Xin Jiang, Qun Liu, Zhi-Ming Ma
+  venue: ICLR
+  year: 2021
+  url: https://arxiv.org/abs/2103.08933
+
+- id: bn-sharpness
+  title: BN-invariant Sharpness Regularizes the Training Model to Better Generalization
+  authors: Mingyang Yi, Huishuai Zhang, Wei Chen, Zhi-Ming Ma, Tie-Yan Liu
+  venue: IJCAI
+  year: 2019
+  url: https://www.ijcai.org/proceedings/2019/578
+
+- id: scale-free
+  title: Improving Deep Learning by Regularized Scale-Free MSE of Representations
+  authors: Xufang Luo, Mingyang Yi, Yunhong Wang
+  venue: ICONIP
+  year: 2019
+  url: https://doi.org/10.1007/978-3-030-36708-4_21
+
+- id: mge
+  title: 'MGE: A Membership Guided Data Extraction Attack against Diffusion Models'
+  authors: Yuchang Mei, Longqiang Wang, Haoyang Jiang, Mingyang Yi, Shaolei Zhang, Keman Huang, Wuqiong Pan, Ju Fan
+  venue: Preprint
+  year: 2026
+  url: https://arxiv.org/abs/2611.10678
+
+- id: sra
+  title: 'SRA: Selective Residual Adaptation for LLM Reasoning Enhancement'
+  authors: Zhenxing Dou, Kun He, Mingyang Yi†, Yong Liu†
+  venue: Preprint
+  year: 2026
+  url: https://arxiv.org/abs/2610.34199
+
+- id: merit
+  title: 'MERIT: Multimodal Evidence Reasoning over Image Tables'
+  authors: Haoyang Jiang, Zhuotong Fan, Mingyang Yi†, Ju Fan, Lanqing Hu, Xiao Zan
+  venue: Preprint
+  year: 2026
+  url: https://arxiv.org/abs/2610.17937
+
+- id: off-policy
+  title: 'Turning Off-Policy Tokens On-Policy: A Plug-in Approach for Improving LLM Alignment'
+  authors: Yu Li*, Xiuyu Li*, Mingyang Yi†, Jiaxing Wang, Liangxu Zhang, Zhaolong Xing, Zhen Chen
+  venue: Preprint
+  year: 2026
+  url: https://arxiv.org/abs/2607.04728
+
+- id: reconstruction
+  title: 'Fragile Reconstruction: Adversarial Vulnerability of Reconstruction-Based Detectors for Diffusion-Generated Images'
+  authors: Haoyang Jiang, Mingyang Yi†, Shaolei Zhang, Junxian Cai, Qingbin Liu, Xi Chen, Ju Fan
+  venue: Preprint
+  year: 2026
+  url: https://arxiv.org/abs/2604.12781
+
+- id: ofa
+  title: 'OFA-Diffusion Compression: Compressing Diffusion Model in One-Shot Manner'
+  authors: Haoyang Jiang*, Zekun Wang*, Mingyang Yi†, Xiuyu Li, Lanqing Hu, Junxian Cai, Qingbin Liu, Xi Chen, Ju Fan
+  venue: Preprint
+  year: 2026
+  url: https://arxiv.org/abs/2604.12668
+
+- id: rlhf
+  title: Towards a Theoretical Understanding to the Generalization of RLHF
+  authors: Zhaochun Li, Mingyang Yi†, Yue Wang, Shisheng Cui, Yong Liu
+  venue: Preprint
+  year: 2026
+  url: https://arxiv.org/abs/2601.16403
+
+- id: dpo
+  title: 'Reveal the Mystery of DPO: The Connection between DPO and RL Algorithms'
+  authors: Xuerui Su*, Yue Wang*, Jinhua Zhu, Mingyang Yi, Feng Xu, Zhiming Ma, Yuting Liu†
+  venue: Preprint
+  year: 2025
+  url: https://arxiv.org/abs/2502.03095
+  note: ICLR 2025 Workshop on Reasoning and Planning for LLMs
+
+- id: denoising
+  title: Denoising Data with Measurement Error Using a Reproducing Kernel-Based Diffusion Model
+  authors: Mingyang Yi, Marcos Matabuena, Zhi-Ming Ma, Ruoyu Wang†
+  venue: Preprint
+  year: 2025
+  url: https://arxiv.org/abs/2501.00212
+
+- id: editing
+  title: Enhancing Text-to-Image Editing via Hybrid Mask-Informed Fusion
+  authors: Aoxue Li*, Mingyang Yi*†, Zhenguo Li
+  venue: Preprint
+  year: 2024
+  url: https://arxiv.org/abs/2405.15313
+
+- id: diffusion-generalization
+  title: On the Generalization of Diffusion Model
+  authors: Mingyang Yi, Jiacheng Sun, Zhenguo Li
+  venue: Preprint
+  year: 2023
+  url: https://arxiv.org/abs/2305.14712
+
+- id: flatness
+  title: Positively Scale-Invariant Flatness of ReLU Neural Networks
+  authors: Mingyang Yi, Qi Meng, Wei Chen, Zhi-Ming Ma, Tie-Yan Liu
+  venue: Preprint
+  year: 2019
+  url: https://arxiv.org/abs/1903.02237

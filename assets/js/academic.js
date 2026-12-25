@@ -1,0 +1,81 @@
+const menu = document.querySelector(".menu");
+const links = document.querySelector("#links");
+const compact = window.matchMedia("(max-width: 960px)");
+
+function setMenu(open) {
+  menu.hidden = !compact.matches;
+  menu.setAttribute("aria-expanded", String(open));
+  links.hidden = compact.matches && !open;
+}
+
+setMenu(false);
+compact.addEventListener("change", () => setMenu(false));
+menu.addEventListener("click", () => setMenu(links.hidden));
+document.addEventListener("click", event => {
+  if (!menu.contains(event.target)) setMenu(false);
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && !menu.hidden && !links.hidden) {
+    setMenu(false);
+    menu.focus();
+  }
+});
+
+const sections = Array.from(document.querySelectorAll("main > section[id]"));
+if (sections.length > 1) {
+  const navigation = Array.from(links.querySelectorAll("a"));
+  let previous;
+  function updateNavigation() {
+    const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    const current = atEnd ? sections[sections.length - 1] :
+      sections.filter(section => section.getBoundingClientRect().top <= 115).pop() || sections[0];
+    if (current === previous) return;
+    previous = current;
+    for (const link of navigation) {
+      if (link.hash === "#" + current.id) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    }
+  }
+  updateNavigation();
+  window.addEventListener("scroll", updateNavigation, { passive: true });
+  window.addEventListener("resize", updateNavigation);
+}
+
+const filters = document.querySelector(".filters");
+if (filters) {
+  const search = document.querySelector("#search");
+  const year = document.querySelector("#year");
+  const result = document.querySelector("#results");
+  const groups = document.querySelectorAll(".group");
+  const papers = Array.from(document.querySelectorAll(".citation"));
+
+  function filterPapers() {
+    const query = search.value.toLowerCase().trim().split(/\s+/);
+    let count = 0;
+    for (const paper of papers) {
+      const text = paper.textContent.toLowerCase();
+      paper.hidden = (year.value && year.value !== paper.dataset.year) ||
+        !query.every(term => text.includes(term));
+      if (!paper.hidden) count++;
+    }
+    for (const group of groups) {
+      let next = group.nextElementSibling;
+      while (next && next.matches(".citation[hidden]")) next = next.nextElementSibling;
+      group.hidden = !next || !next.matches(".citation");
+    }
+    result.textContent = count === papers.length ? "" : count === 0 ?
+      "No matches. Try another search or reset the filters." :
+      count + " of " + papers.length + " papers";
+  }
+  filters.hidden = false;
+  search.addEventListener("input", filterPapers);
+  year.addEventListener("change", filterPapers);
+  document.querySelector("#reset").addEventListener("click", () => {
+    search.value = "";
+    year.value = "";
+    filterPapers();
+    search.focus();
+  });
+  window.addEventListener("pageshow", filterPapers);
+  filterPapers();
+}

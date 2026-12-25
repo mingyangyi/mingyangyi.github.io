@@ -1,0 +1,34 @@
+<p class="legend"><sup>*</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding author</p>
+{% assign number = 0 %}
+{% assign previous_group = nil %}
+{% for paper in site.data.publications %}
+  {% if include.selected and paper.summary == nil %}{% continue %}{% endif %}
+  {% assign number = number | plus: 1 %}
+  {% unless include.selected %}
+    {% assign group = paper.year %}
+    {% if paper.venue == 'Preprint' %}{% assign group = 'Preprints' %}{% endif %}
+    {% if previous_group != group %}
+      <h2 class="group">{{ group }}</h2>
+      {% assign previous_group = group %}
+    {% endif %}
+  {% endunless %}
+  <article class="citation" id="{{ paper.id }}" data-year="{{ paper.year }}">
+    {% if include.selected and paper.figure %}
+      <div class="illustration">
+        <span>{{ paper.venue }} {{ paper.year }}</span>
+        <svg aria-hidden="true"><use href="#fig-{{ paper.figure }}"/></svg>
+      </div>
+    {% endif %}
+    <div class="entry">
+      <h3><span class="number">[{{ number }}]</span> <a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
+      <p class="authors">{{ paper.authors | escape | replace: 'Mingyang Yi', '<strong>Mingyang Yi</strong>' | replace: '*', '<sup>*</sup>' | replace: '†', '<sup>†</sup>' }}</p>
+      <div class="publication-meta">
+        <span class="venue">{{ paper.venue }} {{ paper.year }}</span>
+        {% if paper.note %}<span class="note">{{ paper.note | escape }}</span>{% endif %}
+        {% if include.selected and paper.summary %}
+          <details><summary>Summary</summary><p>{{ paper.summary | escape }}</p></details>
+        {% endif %}
+      </div>
+    </div>
+  </article>
+{% endfor %}

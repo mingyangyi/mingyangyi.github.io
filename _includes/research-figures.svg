@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="fig-agent" viewBox="0 0 90 72">
+    <g fill="none" stroke="#93ace5" stroke-width="2.3">
+      <path d="M10 36C26 36 24 19 38 19H54C65 19 66 9 79 9M54 19C66 19 66 27 79 27M10 36C26 36 24 53 38 53H54C65 53 66 63 79 63M54 53C65 53 66 45 79 45"/>
+      <path d="M10 36C26 36 24 19 38 19H54C65 19 66 9 79 9" stroke="#2862c7" stroke-width="3.5"/>
+    </g>
+    <g fill="#acc5fa"><circle cx="79" cy="27" r="4.8"/><circle cx="79" cy="45" r="4.8"/><circle cx="79" cy="63" r="4.8"/></g>
+    <circle cx="10" cy="36" r="6" fill="#194480"/>
+    <rect x="31" y="9" width="24" height="20" rx="5" fill="#346bdd"/>
+    <rect x="31" y="43" width="24" height="20" rx="5" fill="#6897f1"/>
+    <path d="M37 16h12m-12 6h7m-3 27-4 4 4 4m4-8 4 4-4 4" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="79" cy="9" r="8" fill="#15a187"/>
+    <path d="m75 9 3 3 5-6" stroke="white" stroke-width="2" fill="none"/>
+  </symbol>
+  <symbol id="fig-optimization" viewBox="0 0 90 72">
+    <g transform="rotate(-28 45 36)" stroke="#24998e" stroke-width="1.4">
+      <ellipse cx="45" cy="36" rx="44" ry="26" fill="#e1f6f4"/>
+      <ellipse cx="45" cy="36" rx="35" ry="20" fill="#c4efea"/>
+      <ellipse cx="45" cy="36" rx="26" ry="14.5" fill="#a2e0d8"/>
+      <ellipse cx="45" cy="36" rx="17" ry="9" fill="#75cabe"/>
+      <ellipse cx="45" cy="36" rx="8" ry="4.5" fill="#379e94"/>
+    </g>
+    <path d="M13 8 23 40 34 23 39 39 45 36" stroke="#123d5f" stroke-width="2.2" stroke-linejoin="round" fill="none"/>
+    <g fill="#123d5f"><circle cx="13" cy="8" r="3.5"/><circle cx="23" cy="40" r="3"/><circle cx="34" cy="23" r="2.6"/><circle cx="39" cy="39" r="2"/></g>
+    <circle cx="45" cy="36" r="4" fill="#f89b38" stroke="white" stroke-width="1.4"/>
+  </symbol>
+  <symbol id="fig-generalization" viewBox="0 0 90 72">
+    <path d="M6 6v60h79" fill="none" stroke="#8995ac" stroke-width="1.6"/>
+    <path d="M12 10C17 57 68 14 81 62H12Z" fill="#ede8ff"/>
+    <path d="M12 10C17 57 68 14 81 62" fill="none" stroke="#504a99" stroke-dasharray="4 3" stroke-width="2.1"/>
+    <g fill="#7b63c4"><circle cx="18" cy="46" r="3.6"/><circle cx="31" cy="41" r="3.3"/><circle cx="39" cy="56" r="3.7"/><circle cx="50" cy="46" r="3.6"/><circle cx="62" cy="54" r="3.6"/><circle cx="25" cy="55" r="3.1"/><circle cx="41" cy="39" r="2.9"/></g>
+    <g fill="#e59a3d"><circle cx="26" cy="13" r="3.6"/><circle cx="39" cy="21" r="3.6"/><circle cx="54" cy="12" r="3.6"/><circle cx="65" cy="24" r="3.5"/><circle cx="76" cy="15" r="3.1"/><circle cx="79" cy="34" r="3.4"/><circle cx="53" cy="24" r="2.7"/></g>
+  </symbol>
+  <symbol id="fig-diffusion" viewBox="0 0 90 72">
+    <defs>
+      <pattern id="noise" width="9" height="11" patternUnits="userSpaceOnUse">
+        <rect width="9" height="11" fill="#f8eadd"/>
+        <path d="M0 0h3v4H0zM6 4h3v4H6zM3 9h2v2H3z" fill="#eb995e"/>
+        <path d="M1 6h3v3H1zM5 1h2v2H5z" fill="#7989b4"/>
+      </pattern>
+    </defs>
+    <rect x="3" y="7" width="45" height="40" rx="5" fill="url(#noise)" stroke="#c98a57" stroke-width="1.5"/>
+    <rect x="20" y="19" width="48" height="39" rx="5" fill="#ffdbad" stroke="#fff" stroke-width="3"/>
+    <path d="m21 45 13-13 13 14 8-9 11 11v8H21Z" fill="#e9a568"/>
+    <rect x="34" y="28" width="53" height="39" rx="5" fill="#ffebce" stroke="#fff" stroke-width="3"/>
+    <circle cx="70" cy="39" r="6.2" fill="#ed9040"/>
+    <path d="m35 57 15-18 18 19 8-9 10 9v6H35Z" fill="#db7844"/>
+    <path d="m35 60 11-10 12 10 9-9 18 13H35Z" fill="#a04438"/>
+    <rect x="35" y="29" width="51" height="37" rx="4" fill="none" stroke="#ae5b34" stroke-width="1.7"/>
+  </symbol>
+  <symbol id="fig-energy" viewBox="0 0 90 72">
+    <path d="M5 57C20 57 18 12 35 12S49 57 85 57" fill="#e1eafe" stroke="#85a3eb" stroke-width="2.1" stroke-dasharray="4 2"/>
+    <path d="M5 57C45 57 40 18 56 18S65 57 85 57" fill="#68cbbb" fill-opacity=".65" stroke="#159c8a" stroke-width="2.2"/>
+    <path d="M4 58h82M43 10h16m-4-4 4 4-4 4" stroke="#365884" stroke-width="1.7" fill="none"/>
+    <g fill="#118d7c"><circle cx="25" cy="65" r="2"/><circle cx="34" cy="65" r="2"/><circle cx="42" cy="65" r="2"/><circle cx="48" cy="65" r="2"/><circle cx="53" cy="65" r="2"/><circle cx="58" cy="65" r="2"/><circle cx="64" cy="65" r="2"/><circle cx="72" cy="65" r="2"/></g>
+  </symbol>
+  <symbol id="fig-memory" viewBox="0 0 90 72">
+    <g stroke="#99a8c5" fill="none" stroke-width="1.8">
+      <path d="M10 52 25 16 39 52M25 16 64 16M51 52 64 16 80 52"/>
+      <rect x="2" y="38" width="42" height="26" rx="6" fill="#e6edfc" stroke="#a3bdf5"/>
+      <rect x="46" y="38" width="42" height="26" rx="6" fill="#ddf6ee" stroke="#94d8c7"/>
+      <path d="m10 55 13-9 13 9m18-9 13 10 12-10"/>
+    </g>
+    <g fill="#497ad8"><circle cx="25" cy="16" r="9"/><circle cx="10" cy="55" r="4"/><circle cx="23" cy="46" r="4"/><circle cx="36" cy="55" r="4"/></g>
+    <g fill="#119287"><circle cx="64" cy="16" r="9"/><circle cx="54" cy="46" r="4"/><circle cx="67" cy="56" r="4"/><circle cx="79" cy="46" r="4"/></g>
+  </symbol>
+</svg>
