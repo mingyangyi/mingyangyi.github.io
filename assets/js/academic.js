@@ -79,3 +79,61 @@ if (filters) {
   window.addEventListener("pageshow", filterPapers);
   filterPapers();
 }
+
+const viewer = document.querySelector("#figure-viewer");
+if (viewer?.showModal) {
+  const enlarged = viewer.querySelector("img");
+  const title = viewer.querySelector("#figure-title");
+  document.querySelectorAll(".illustration").forEach(link => {
+    link.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const paper = link.closest("article").querySelector("h3 a");
+      title.textContent = paper.textContent;
+      title.href = paper.href;
+      enlarged.src = link.href;
+      enlarged.alt = link.querySelector("img").alt;
+      viewer.querySelector("p").textContent = "Figure " + link.dataset.figure + ". " + enlarged.alt;
+      viewer.showModal();
+    });
+  });
+  viewer.addEventListener("click", event => {
+    if (event.target !== viewer) return;
+    const box = viewer.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right ||
+        event.clientY < box.top || event.clientY > box.bottom) viewer.close();
+  });
+}
+
+// Include working paper links when the announcement is shared as plain text.
+const copyAd = document.querySelector(".copy-ad");
+if (copyAd && navigator.clipboard?.writeText) {
+  copyAd.hidden = false;
+  const originalLabel = copyAd.textContent;
+  let resetLabel;
+  copyAd.addEventListener("click", async () => {
+    const notice = copyAd.closest("section");
+    const body = notice.querySelector(".ad-body").cloneNode(true);
+    for (const link of body.querySelectorAll("a[href^='http']")) {
+      link.append(" " + link.href);
+    }
+    for (const list of body.querySelectorAll("ol, ul")) {
+      [...list.children].forEach((item, index) => item.prepend((index + 1) + ". "));
+    }
+    const lines = [...body.querySelectorAll("p, h3, li")].map(el => el.textContent.trim());
+    lines.unshift(notice.querySelector("h2").textContent.trim());
+    try {
+      await navigator.clipboard.writeText(lines.join("\n\n"));
+      copyAd.textContent = "已复制";
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(notice.querySelector(".ad-body"));
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      copyAd.textContent = "请手动复制";
+    }
+    clearTimeout(resetLabel);
+    resetLabel = setTimeout(() => { copyAd.textContent = originalLabel; }, 2400);
+  });
+}

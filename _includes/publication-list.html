@@ -1,9 +1,10 @@
 <p class="legend"><sup>*</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding author</p>
-{% assign number = 0 %}
+{% assign papers = site.data.publications %}
+{% if include.selected %}
+  {% assign papers = papers | where_exp: 'entry', 'entry.selected' | sort: 'selected' %}
+{% endif %}
 {% assign previous_group = nil %}
-{% for paper in site.data.publications %}
-  {% if include.selected and paper.summary == nil %}{% continue %}{% endif %}
-  {% assign number = number | plus: 1 %}
+{% for paper in papers %}
   {% unless include.selected %}
     {% assign group = paper.year %}
     {% if paper.venue == 'Preprint' %}{% assign group = 'Preprints' %}{% endif %}
@@ -14,17 +15,18 @@
   {% endunless %}
   <article class="citation" id="{{ paper.id }}" data-year="{{ paper.year }}">
     {% if include.selected and paper.figure %}
-      <div class="illustration">
+      <a class="illustration" href="{{ '/images/papers/' | append: paper.figure | relative_url }}" aria-label="Enlarge Figure {{ paper.figure_number }} from {{ paper.title | escape }}" data-figure="{{ paper.figure_number }}">
         <span>{{ paper.venue }} {{ paper.year }}</span>
-        <svg aria-hidden="true"><use href="#fig-{{ paper.figure }}"/></svg>
-      </div>
+        <img src="{{ '/images/papers/' | append: paper.figure | relative_url }}" alt="{{ paper.figure_alt | escape }}" loading="lazy">
+      </a>
     {% endif %}
     <div class="entry">
-      <h3><span class="number">[{{ number }}]</span> <a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
+      <h3><span class="number">[{{ forloop.index }}]</span> <a href="{{ paper.url | escape }}">{% if paper.short_name %}<span class="short-name">{{ paper.short_name }} ·</span> {% endif %}{{ paper.title | escape }}</a></h3>
       <p class="authors">{{ paper.authors | escape | replace: 'Mingyang Yi', '<strong>Mingyang Yi</strong>' | replace: '*', '<sup>*</sup>' | replace: '†', '<sup>†</sup>' }}</p>
       <div class="publication-meta">
         <span class="venue">{{ paper.venue }} {{ paper.year }}</span>
         {% if paper.note %}<span class="note">{{ paper.note | escape }}</span>{% endif %}
+        {% if paper.code %}<a class="code" href="{{ paper.code | escape }}" aria-label="Code for {{ paper.title | escape }}"><span aria-hidden="true">&lt;/&gt;</span> Code</a>{% endif %}
         {% if include.selected and paper.summary %}
           <details><summary>Summary</summary><p>{{ paper.summary | escape }}</p></details>
         {% endif %}

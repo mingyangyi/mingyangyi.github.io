@@ -1,6 +1,8 @@
 main:
   - title: About
     url: /#about
+  - title: Recruitment
+    url: /#recruitment
   - title: News
     url: /#news
   - title: Publications

@@ -42,8 +42,6 @@
         <li><svg aria-hidden="true"><use href="#i-pin"/></svg>{{ site.author.location }}</li>
         <li><a href="mailto:{{ site.author.email }}"><svg aria-hidden="true"><use href="#i-mail"/></svg>{{ site.author.email }}</a></li>
         <li><a href="{{ site.author.googlescholar | escape }}"><svg aria-hidden="true"><use href="#i-scholar"/></svg>Google Scholar</a></li>
-        <li><a href="https://github.com/mingyangyi"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
-        <li><a href="https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/0f48e176163240c787c01dd85d4cde40.htm"><svg aria-hidden="true"><use href="#i-school"/></svg>Faculty Profile</a></li>
       </ul>
     </aside>
     <main id="main">
@@ -51,5 +49,15 @@
       <footer><span>© {{ site.time | date: '%Y' }} {{ site.author.name }}</span><a href="#top">Back to top ↑</a></footer>
     </main>
   </div>
+  {% if page.url == '/' %}
+    <dialog id="figure-viewer" aria-labelledby="figure-title">
+      <div class="section-top">
+        <a id="figure-title"></a>
+        <form method="dialog"><button type="submit" aria-label="Close figure" autofocus>×</button></form>
+      </div>
+      <img alt="">
+      <p></p>
+    </dialog>
+  {% endif %}
 </body>
 </html>
