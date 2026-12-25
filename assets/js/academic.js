@@ -109,30 +109,3 @@ if (viewer?.showModal) {
         event.clientY < box.top || event.clientY > box.bottom) viewer.close();
   });
 }
-
-// Copy the current recruitment notice without the button label.
-const copyAd = document.querySelector(".copy-ad");
-if (copyAd && navigator.clipboard?.writeText) {
-  copyAd.hidden = false;
-  const originalLabel = copyAd.textContent;
-  let resetLabel;
-  copyAd.addEventListener("click", async () => {
-    const notice = copyAd.closest("section");
-    const lines = [...notice.querySelectorAll("h2, h3, p, li")].map(el =>
-      (el.matches("li") ? "• " : "") + el.textContent.trim()
-    );
-    try {
-      await navigator.clipboard.writeText(lines.join("\n\n"));
-      copyAd.textContent = "已复制";
-    } catch {
-      const range = document.createRange();
-      range.selectNodeContents(notice.querySelector(".ad-body"));
-      const selection = window.getSelection();
-      selection.removeAllRanges();
-      selection.addRange(range);
-      copyAd.textContent = "请手动复制";
-    }
-    clearTimeout(resetLabel);
-    resetLabel = setTimeout(() => { copyAd.textContent = originalLabel; }, 2400);
-  });
-}

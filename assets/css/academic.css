@@ -159,16 +159,6 @@ main > section + section, .research { margin-top: 24px; }
 .ad-body li::marker { color: var(--blue); font-weight: 600; }
 .ad-body .apply { background: #f1f6ff; padding: 9px 14px; border-radius: 7px; }
 .apply a { display: inline-block; font-weight: 600; }
-.copy-ad {
-  font-size: .89rem;
-  font-weight: 600;
-  color: var(--blue);
-  border-radius: 6px;
-  border: 1px solid #c6d8f4;
-  background: white;
-  padding: 6px 12px;
-}
-.copy-ad:hover { background: #f1f6ff; }
 .news, .institution, .honors, #service h2 + p { margin-top: 18px; }
 .news li, .honors li, .timeline div, #service p { display: grid; grid-template-columns: 100px 1fr; gap: 15px; }
 .news li + li, .honors li + li { margin-top: 10px; }
@@ -357,7 +347,6 @@ details p { margin: 6px 0 0; font-size: .96rem; }
   .programs div + div { padding-left: 0; border: 0; }
   .programs img { margin-bottom: 5px; }
   .recruit h2 { font-size: 1.08rem; }
-  .copy-ad { padding: 5px 8px; font-size: .82rem; }
   .filters { flex-wrap: wrap; }
   .filters .query { flex: 1 1 100%; }
   .filters select { flex: 1; }
@@ -374,7 +363,7 @@ details p { margin: 6px 0 0; font-size: .96rem; }
   .news time { margin-bottom: 2px; }
 }
 @media print {
-  .masthead, .filters, .more, footer, .illustration, .copy-ad { display: none; }
+  .masthead, .filters, .more, footer, .illustration { display: none; }
   .illustration + .entry .venue { position: static; clip-path: none; }
   body { background: white; font-size: 11pt; }
   .columns { display: block; width: 100%; padding: 0; }
