@@ -2,7 +2,7 @@
 layout: academic
 title: Academic Homepage
 permalink: /
-excerpt: "Mingyang Yi, Associate Professor at Renmin University of China. Research on the methods and mechanisms of LLM post-training and the theory and algorithms of self-evolving AI systems."
+excerpt: "Mingyang Yi, Associate Professor at Renmin University of China. Research on LLM post-training, self-evolving AI systems, and generalization and optimization theory."
 redirect_from:
   - /about/
   - /about.html
@@ -12,7 +12,7 @@ redirect_from:
   <div class="intro">
     <h1>About Me</h1>
     <p>I am an Associate Professor in the <a href="https://info.ruc.edu.cn/">School of Information</a> at <a href="https://www.ruc.edu.cn/">Renmin University of China</a> and a part-time graduate advisor at <a href="https://www.bza.edu.cn/">Beijing Zhongguancun Academy</a>.</p>
-    <p>I study the <strong>methods and mechanisms of large language model (LLM) post-training</strong> and develop <strong>theory and algorithms for self-evolving AI systems</strong>. My work on reinforcement learning examines how rewards shape a model’s reasoning, why different skills can interfere during training, and how to reuse experience collected by earlier versions of a model. I also study how models can generate tasks, evaluate their own solutions, and learn from the results. A central question is when this cycle leads to sustained improvement with limited human supervision.</p>
+    <p>I study the <strong>methods and mechanisms of large language model (LLM) post-training</strong>, develop <strong>theory and algorithms for self-evolving AI systems</strong>, and investigate the <strong>theoretical foundations of generalization and optimization in machine learning</strong>.</p>
     <p>I received my Ph.D. in Probability Theory and Mathematical Statistics from the Academy of Mathematics and Systems Science, Chinese Academy of Sciences, in 2022, advised by Prof. <a href="http://homepage.amss.ac.cn/research/homePage/8eb59241e2e74d828fb84eec0efadba5/myHomePage.html">Zhi-Ming Ma</a>. Before joining Renmin, I was a senior researcher at Huawei’s Noah’s Ark Lab and a research intern at Microsoft Research Asia.</p>
   </div>
   <div class="panel research">
