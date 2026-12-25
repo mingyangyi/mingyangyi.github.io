@@ -15,19 +15,19 @@
 
 - id: rlvr-optimum
   title: 'When Learning Misses the Target: Bridging the Gap Between RLVR and its Optimum'
-  authors: Yuchen Zhang, Mingyang Yi†, Chen Wang, Zhaochun Li, Zedong Dan, Yanlin Tang, Yue Wang
+  authors: Yuchen Zhang, Mingyang Yi†, Chen Wang, Zhaochun Li, Zedong Dan, Yanlin Tang, Yue Wang†
   venue: ICLR
   year: 2027
   url: https://openreview.net/forum?id=E2hFunZ8f2
-  note: Co-corresponding author
+  note: Co-corresponding authors
 
 - id: rlvr-diversity
   title: 'Rethinking diversity in RLVR: from policy entropy to semantic coverage'
-  authors: Zhaochun Li, Mingyang Yi†, Yue Wang, Shisheng Cui, Yong Liu
+  authors: Zhaochun Li, Mingyang Yi†, Yue Wang†, Shisheng Cui, Yong Liu
   venue: ICLR
   year: 2027
   url: https://openreview.net/forum?id=vFiySeyi1k
-  note: Co-corresponding author
+  note: Co-corresponding authors
 
 - id: agentic-rl
   title: 'Reasoning and Tool-Use Compete in Agentic RL: From Quantifying Interference to Disentangled Tuning'
